@@ -4,7 +4,7 @@
 
 * Used prompt to create the Document assistant
 
-Create a simple Streamlit AI Document Assistant. Use one app.py and requirements.txt and readme.md file. 
+_ 1. Create a simple Streamlit AI Document Assistant. Use one app.py and requirements.txt and readme.md file. 
 
 Start with PDF, DOCX, TXT and MD upload. Extract text and show the extracted document information. Keep the code simple and easy to explain.
 
