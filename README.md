@@ -2,7 +2,7 @@
 
 
 
-Used prompt to create the Document assistant
+* Used prompt to create the Document assistant
 
 Create a simple Streamlit AI Document Assistant. Use one app.py and requirements.txt and readme.md file. 
 
