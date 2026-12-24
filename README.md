@@ -49,4 +49,12 @@ Screen of the created Document Assistant Application
 
 
 
+Below are the sample question can be asked in the application?
+
+1.What is the maximum staff car loan?
+2.When is a medical certificate needed?
+3.What rating is needed for promotion?
+
+
+
 week 4  2026-12-21 Session
