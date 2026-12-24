@@ -45,6 +45,8 @@ Screen of the created Document Assistant Application
 <img width="1902" height="991" alt="image" src="https://github.com/user-attachments/assets/a6960b9d-231c-4405-82e3-f8e24eab7f0f" />
 
 
+<img width="1494" height="1025" alt="image" src="https://github.com/user-attachments/assets/759a6fd0-d6ad-4ff8-8179-4379ef98b074" />
+
 
 
 week 4  2026-12-21 Session
