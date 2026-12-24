@@ -39,4 +39,12 @@
 17. Make sure the app does not give any error.. recheck the model versions and requirements.
 
 
+
+Screen of the created Document Assistant Application
+
+<img width="1902" height="991" alt="image" src="https://github.com/user-attachments/assets/a6960b9d-231c-4405-82e3-f8e24eab7f0f" />
+
+
+
+
 week 4  2026-12-21 Session
